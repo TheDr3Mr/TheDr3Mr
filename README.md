@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:5B21B6,100:10B981&height=200&section=header&text=Jensen%20Riopedre%20Qui%C3%B1ones&fontSize=38&fontColor=F5F3FF&fontAlignY=38&desc=TheDr3Mr%20%E2%80%A2%20Computer%20Science%20Student%20%26%20Aspiring%20Game%20Developer&descSize=16&descAlignY=58&animation=fadeIn" alt="TheDr3Mr Header" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=Computer+Science+Undergraduate+%7C+Sabana+Grande%2C+PR;Aspiring+Game+Developer%2C+Animator+%26+Software+Engineer;Bridging+Storytelling%2C+Design%2C+and+Software" alt="TheDr3Mr Tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=Computer+Science+Undergraduate+%7C+Sabana+Grande%2C+PR;Aspiring+Game+Developer%2C+Animator+%26+Software+Engineer;Bridging+Storytelling%2C+Design%2C+and+Software" alt="TheDr3Mr" />
 
 </div>
 
